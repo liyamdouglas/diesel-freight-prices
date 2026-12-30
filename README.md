@@ -1,22 +1,22 @@
 # Diesel prices and road freight prices
 
-When diesel gets more expensive, does it cost more to move goods by road? A short Python project using UK data.
+When diesel gets more expensive, does it cost more to move goods by road? I looked at this using UK data and Python.
 
 ![Chart](chart.png)
 
 ## What I did
 1. Took quarterly diesel pump prices (without VAT) and the ONS price index for road freight.
-2. Worked out how much each had changed compared with a year earlier.
-3. Measured how closely they move together (correlation) and drew a line of best fit.
+2. Worked out the % change in each compared with a year earlier.
+3. Found the correlation and drew a line of best fit.
 
-## What I found (2004 Q3 to 2026 Q3)
+## Results (2004 Q3 to 2026 Q3)
 - The two move closely together: correlation **0.77**.
 - A 10% rise in diesel goes with freight prices about **1.6 points** higher.
 
 ## What this does not show
-- It does not prove diesel *causes* the change. General inflation or strong demand could push both up.
-- It only looks at the same year-long window, not delayed effects.
-- The yearly changes overlap, so there is less independent information than 89 quarters suggests.
+- It does not prove diesel *causes* the change. Inflation or high demand could push both up.
+- It does not check whether freight prices react later.
+- The yearly changes overlap, so 89 quarters is less data than it sounds.
 
 ## Run it
     pip install -r requirements.txt
